@@ -3,8 +3,6 @@
 
 A single-page web app that transcribes speech to text in real time, with a simple sign-in flow and a dashboard for recording, viewing, and exporting transcripts.
 
-**Live demo:** _add your deployed link here_
-
 ## Features
 
 - **Email/password auth** — sign up and sign in, with session persistence so you stay logged in across page reloads
